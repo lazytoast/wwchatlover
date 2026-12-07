@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  const APP_PASSWORD = '07721'; // Front-end test lock only; change this value before distribution.
+  const APP_PASSWORD = '2026'; // Front-end test lock only; change this value before distribution.
   const STORE = Object.freeze({
     sessions: 'sylvie_agent_sessions_v1',
     tasks: 'sylvie_recent_tasks_v1',
